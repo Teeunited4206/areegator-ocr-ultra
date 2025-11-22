@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Areegator OCR Ultra",
+  "description": "Advanced OCR processing application with ultra-fast document analysis and AI-powered data extraction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
